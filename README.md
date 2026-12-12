@@ -31,6 +31,17 @@ Undo restores the last run and leaves a moved file in place if its original name
 has since been reused. The undo history is stored in
 `.tidyup-undo.json` inside the selected folder.
 
+
+
+##ScreenShots##
+<img width="490" height="632" alt="image" src="https://github.com/user-attachments/assets/4cd35013-8e8c-4f62-bfbb-11af558091e3" />
+<img width="779" height="339" alt="image" src="https://github.com/user-attachments/assets/20a109e2-bc37-4b58-bcaa-3ebeeef00546" />
+<img width="591" height="590" alt="image" src="https://github.com/user-attachments/assets/101fd60d-a528-4560-bb0e-a69386b989f6" />
+
+
+
+
+
 ## Tests
 
 ```powershell
