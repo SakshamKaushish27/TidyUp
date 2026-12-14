@@ -26,6 +26,20 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
+
+def getSummary(moves,dry_run=False):
+    files_by_folder={}
+    for move in moves:
+        key=move.destination.parent.name
+        #files_by_folder[key]=files_by_folder.get(key,0)+1
+        if key in files_by_folder:
+            files_by_folder[key]+=1
+        else:
+            files_by_folder[key]=1
+    return files_by_folder
+
+
+
 def main() -> int:
     args = build_parser().parse_args()
     if args.command == "organize":
@@ -39,6 +53,11 @@ def main() -> int:
                 print(f"\nDry run: {len(moves)} file(s) would be moved.")
             else:
                 print(f"\nOrganized {len(moves)} file(s).")
+
+            summary=getSummary(moves,dry_run=args.dry_run)
+            print("\n---SUMMARY---")
+            for folder,count in summary.items():
+                print(f"{folder}: {count} file{'s' if count>1 else ''}")
         return 0
 
     result = undo_organization(args.folder)
