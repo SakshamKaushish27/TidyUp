@@ -40,6 +40,9 @@ has since been reused. The undo history is stored in
 <img width="591" height="590" alt="image" src="https://github.com/user-attachments/assets/101fd60d-a528-4560-bb0e-a69386b989f6" />
 
 
+## Further Expansion:
+|Date| Feature|
+|14 Dec| Added a simple summary feature inside the cli.py file to make it better|
 
 
 
