@@ -42,6 +42,7 @@ has since been reused. The undo history is stored in
 
 ## Further Expansion:
 |Date| Feature|
+| --- | --- |
 |14 Dec| Added a simple summary feature inside the cli.py file to make it better|
 
 
