@@ -169,6 +169,8 @@ def organize_directory(directory: Path, dry_run: bool = False) -> list[Move]:
             shutil.move(str(move.source), str(move.destination))
             manifest_moves.append(move)
             _write_manifest(directory, manifest_moves)
+
+        
     except Exception:
         if not manifest_moves:
             _remove_manifest(directory)
@@ -208,3 +210,6 @@ def undo_organization(directory: Path) -> UndoResult:
     else:
         _remove_manifest(directory)
     return UndoResult(restored=restored, conflicts=conflicts)
+
+
+#Will add sorting option
